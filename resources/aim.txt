@@ -1,0 +1,54 @@
+CAHIER DES CHARGES
+Création du site web de l’Association AFAS
+(Association pour la Formation et l’Action Sociale)
+
+1. Contexte du projet
+AFAS est une organisation engagée dans la formation professionnelle, l’insertion socio-économique, l’accompagnement social et l’éducation.
+Le site web sera la plateforme officielle de présentation, d’information et d’inscription.
+2. Objectifs du site
+• Présenter l’association et sa mission
+• Valoriser les programmes (PAIP, AFAS Kids, AFAS Elikya)
+• Permettre les inscriptions
+• Attirer partenaires et bailleurs
+• Diffuser les activités et actualités
+3. Public cible
+• Jeunes
+• Femmes en difficulté
+• ONG et institutions
+• Entreprises et partenaires
+• Donateurs
+4. Structure du site (Menu)
+Accueil
+À propos
+Programmes
+Formations
+Action sociale
+Actualités
+Partenariats
+Inscription
+Contact
+Boutons : S’inscrire / Devenir partenaire
+5. Description des pages
+ACCUEIL : slogan, présentation, programmes, appel à action
+À PROPOS : mission, vision, valeurs
+PROGRAMMES : PAIP et AFAS Kids
+FORMATIONS : liste et inscriptions
+ACTION SOCIALE : AFAS Elikya et impact social
+ACTUALITÉS : événements et témoignages
+PARTENARIATS : collaboration
+INSCRIPTION : formulaire
+CONTACT : coordonnées et carte
+6. Fonctionnalités techniques
+• Formulaire d’inscription
+• Responsive design
+• Espace administrateur
+• Réseaux sociaux
+7. Design attendu
+Moderne, professionnel, inspirant
+Couleurs : bleu, blanc, vert/orange
+8. Technologies recommandées
+WordPress ou CMS similaire
+9. Sécurité
+SSL, protection des données, sauvegardes
+10. Résultat attendu
+Site professionnel, crédible, facile à administrer

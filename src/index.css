@@ -1,0 +1,20 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+}
+
+.hero-gradient {
+  background: linear-gradient(135deg, #1c341d 0%, #2d5a3d 50%, #1c341d 100%);
+}
+
+.orange-accent {
+  color: #ef7e17;
+}
