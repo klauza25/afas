@@ -1,6 +1,8 @@
 import { Link } from 'react-router-dom';
 import { ArrowRight, Star, Target, Shield, TrendingUp } from 'lucide-react';
-import { PaipLogo, AfasKidsLogo, AfasElykiaLogo } from '../components/Logos';
+import { PaipLogo,AfasKidsLogo,  AfasElykiaLogo } from '../components/Logos';
+
+
 
 export default function Home() {
   return (

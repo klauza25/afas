@@ -10,7 +10,10 @@
       "Bash(git add *)",
       "Bash(git commit *)",
       "Bash(git reset *)",
-      "Bash(rmdir *)"
+      "Bash(rmdir *)",
+      "Bash(gh *)",
+      "Bash(git remote *)",
+      "Bash(git push *)"
     ]
   },
   "$version": 3
